@@ -1,5 +1,9 @@
 # Diário do TCC
-
+## 07/12/2026 (noite)
+- Revisão e fechamento do bloco 2 (WSUS): papel da GPO, descontinuação
+  (deprecated ≠ desligado), substitutos e fragmentação em parque misto.
+- Próximo: bloco 3 (Entra ID).
+- 
 ## 07/12/2026
 - Criado o repositório com o esboço inicial: estrutura do trabalho, rascunho da
   introdução, recorte de escopo, notas dos blocos 1 e 2, mapa de tecnologias e
