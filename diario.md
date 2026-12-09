@@ -1,9 +1,22 @@
 # Diário do TCC
+
+## 08/12/2026 (rodada 002)
+- Orientador definiu: documento final em LaTeX no modelo de TCC da UERJ;
+  trabalho com IA regido por guardrails (proveniência, git, referências,
+  metodologia e ética); agente de metodologia `metodologiadapesquisa`.
+- Criados `AGENTS.md`, a pasta `guardrails/`, o agente de metodologia e a
+  seção `doc/` (referências em BibTeX e tabelas suplementares das rodadas 001
+  e 002).
+- `referencias.md` passou a registrar primeiro e último acesso de cada fonte.
+- Leitura da semana: Fontelles et al., diretrizes para protocolo de pesquisa.
+- Pendente: receber o modelo LaTeX da UERJ do orientador.
+- Estudo de guardrails(conceito e motivação), LaTeX e branch.
+- Revisão e aceite da rodada 002
+
 ## 07/12/2026 (noite)
 - Revisão e fechamento do bloco 2 (WSUS): papel da GPO, descontinuação
   (deprecated ≠ desligado), substitutos e fragmentação em parque misto.
-- Próximo: bloco 3 (Entra ID).
-- 
+
 ## 07/12/2026
 - Criado o repositório com o esboço inicial: estrutura do trabalho, rascunho da
   introdução, recorte de escopo, notas dos blocos 1 e 2, mapa de tecnologias e

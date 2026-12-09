@@ -17,7 +17,14 @@ aplicado pequeno (script) que demonstra, na prática, um dos pontos levantados.
 
 ## Status
 
-Fase atual: **esboço inicial e estudo das tecnologias.**
+Fase atual: **esboço inicial, estudo das tecnologias e definição dos guardrails.**
+
+## Uso de IA e guardrails
+
+Este trabalho usa agentes de IA como apoio, sob regras explícitas definidas com
+o orientador: ver `AGENTS.md` e a pasta `guardrails/`. Cada rodada de trabalho
+fica registrada numa branch própria e numa tabela suplementar em
+`doc/proveniencia/`.
 
 ## Organização do repositório
 
@@ -30,3 +37,7 @@ Fase atual: **esboço inicial e estudo das tecnologias.**
 | `tecnologias.md` | Mapa das tecnologias por categoria (base do comparativo) |
 | `referencias.md` | Fontes levantadas até agora |
 | `diario.md` | Registro do que foi feito a cada dia |
+| `AGENTS.md`, `CLAUDE.md` | Instruções para agentes de IA |
+| `guardrails/` | Regras de proveniência, git, referências, metodologia e ética |
+| `agentes/` | Agente de metodologia (`metodologiadapesquisa`) |
+| `doc/` | Documento final em LaTeX, referências (`.bib`) e tabelas de proveniência |
