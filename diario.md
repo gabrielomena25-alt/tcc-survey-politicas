@@ -1,5 +1,18 @@
 # Diário do TCC
 
+## 11/12/2026 (rodada 003)
+- Orientador enviou o modelo LaTeX da UERJ (Overleaf: modelo de dissertação
+  UERJ, PPG em Engenharia Mecânica) e definiu: criar um conjunto de `.md` no
+  formato do modelo, mantido no git; o agente lê as mudanças desses `.md` e
+  as reaplica no LaTeX depois da permissão do autor; sempre em branch e
+  depois na principal. Prazo: modelo no git neste fim de semana.
+- Criados `modelo-uerj/` (metadados, pré-textuais, capítulos, pós-textuais e
+  formatação), o guardrail `guardrails/modelo-latex.md` e o agente
+  `sincronizalatex`.
+- Pendente: baixar o código do modelo no Overleaf e colocá-lo em `doc/`;
+  confirmar com o orientador centro/instituto, texto da folha de rosto e se o
+  TCC precisa de ficha catalográfica.
+
 ## 08/12/2026 (rodada 002)
 - Orientador definiu: documento final em LaTeX no modelo de TCC da UERJ;
   trabalho com IA regido por guardrails (proveniência, git, referências,

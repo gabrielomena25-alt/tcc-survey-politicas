@@ -1,7 +1,9 @@
 # Documento de entrega (LaTeX)
 
 O documento final será diagramado em LaTeX, no modelo de TCC da UERJ
-fornecido pelo orientador.
+fornecido pelo orientador. O texto é escrito em Markdown em `modelo-uerj/` e
+reaplicado aqui pelo agente `sincronizalatex` (ver
+`guardrails/modelo-latex.md`).
 
 ## Estrutura
 
@@ -13,7 +15,12 @@ fornecido pelo orientador.
 
 ## Situação
 
-- [ ] Receber o modelo LaTeX da UERJ do orientador e adicioná-lo em `doc/`.
+- [x] Receber o modelo LaTeX da UERJ do orientador (11/12/2026, link do
+      Overleaf; ver `modelo-uerj/README.md`).
+- [x] Criar o conjunto de Markdown do modelo em `modelo-uerj/` (rodada 003).
+- [ ] Baixar o código do modelo no Overleaf e adicioná-lo em `doc/`, sem
+      alterações, num commit próprio (versão original preservada).
+- [ ] Adaptar folha de rosto e `.bib` ao TCC (`modelo-uerj/04-formatacao.md`).
 - [ ] Migrar o conteúdo de `esboco/` para os capítulos do modelo.
 - [ ] Incluir as tabelas de `doc/proveniencia/` como material suplementar.
 

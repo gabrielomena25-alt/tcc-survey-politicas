@@ -1,8 +1,8 @@
 # TCC – Gestão de políticas de segurança em infraestrutura de TI híbrida
 
 **Aluno:** Gabriel Costa da Silva Omena
-**Curso:** Bacharelado em Ciência da Computação – UERJ
-**Orientador:** Anderson
+**Curso:** Bacharelado em Ciência da Computação – UERJ Zona Oeste (UERJ-ZO)
+**Orientador:** Prof. Esp. Anderson Ferreira de Oliveira
 **Disciplina:** Projeto Final I
 **Formato:** Technology Survey + case aplicado
 
@@ -38,6 +38,7 @@ fica registrada numa branch própria e numa tabela suplementar em
 | `referencias.md` | Fontes levantadas até agora |
 | `diario.md` | Registro do que foi feito a cada dia |
 | `AGENTS.md`, `CLAUDE.md` | Instruções para agentes de IA |
-| `guardrails/` | Regras de proveniência, git, referências, metodologia e ética |
-| `agentes/` | Agente de metodologia (`metodologiadapesquisa`) |
+| `guardrails/` | Regras de proveniência, git, referências, metodologia, ética e modelo LaTeX |
+| `agentes/` | Agentes de metodologia (`metodologiadapesquisa`) e de sincronização Markdown → LaTeX (`sincronizalatex`) |
+| `modelo-uerj/` | Texto do trabalho em Markdown, no formato do modelo UERJ (fonte do LaTeX) |
 | `doc/` | Documento final em LaTeX, referências (`.bib`) e tabelas de proveniência |
