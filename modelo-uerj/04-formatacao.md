@@ -45,3 +45,22 @@ O modelo é de dissertação de mestrado. Para este TCC:
 - Sequência: `pdflatex` → `bibtex` → `pdflatex` → `pdflatex`.
 - Conferir na primeira compilação: acentos (utf8), estilo `abnt-num`
   encontrado, datas de acesso aparecendo nas referências.
+
+## repUERJ: o que mudou na rodada 004
+
+> Nota: levantado ao compilar o repUERJ v.2026.03 em 14/12/2026.
+
+- Arquivo principal: `doc/tcc.tex` (o `modelo.tex` original fica ao lado,
+  sem alterações). Classe `repUERJ`, citação autor-data (`abntex2cite`,
+  opção `alf`), estilo `abntex2-alf.bst`.
+- Tabelas: o repUERJ usa `\begin{table}[posição]{largura}`. As tabelas de
+  proveniência usam a sintaxe padrão do LaTeX; o `tcc.tex` restaura essa
+  sintaxe só no apêndice das tabelas.
+- Data de acesso: o `abntex2-alf.bst` imprime o campo `urlaccessdate`, não
+  o `urldate`. Quando o texto começar a citar, registrar as duas formas no
+  `.bib`.
+- Não usar `\nocite{*}`: ele puxa as entradas de controle do abnTeX2 e o
+  BibTeX falha. As referências aparecem conforme o texto cita.
+- Na folha de aprovação, o orientador entra sozinho; as outras assinaturas
+  não podem começar com `[`, porque o LaTeX lê como medida de espaço.
+

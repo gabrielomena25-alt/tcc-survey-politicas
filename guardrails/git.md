@@ -23,3 +23,18 @@ agente altera a `main` diretamente.
 - Nenhum agente trabalha diretamente na `main`.
 - Nenhum agente reescreve o histórico (`rebase`, `push --force`, `reset` em
   commits publicados).
+
+## Issues (orientador, 14/12/2026)
+
+O orientador abre issues no GitHub com os pedidos. Cada issue é respondida
+por uma branch e pelo processo de merge; uma branch pode responder a uma ou
+mais issues.
+
+- **Nome da branch.** `rodada-NNN-issue-N-descricao-curta` (exemplo:
+  `rodada-004-issue-1-guardrail-latex`).
+- **Commits.** Cada commit cita a issue com `(refs #N)`. O último commit da
+  branch, ou a descrição do pull request, traz `Closes #N`, que fecha a
+  issue quando o merge chega na `main`.
+- **Progresso.** Quando um artefato muda, a issue ou o bug relacionado é
+  atualizado, ajustado ou encerrado conforme o progresso. Issue que fica
+  aberta depois do merge recebe um comentário dizendo o que falta.
