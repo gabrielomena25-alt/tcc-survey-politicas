@@ -1,0 +1,5 @@
+# Arquivos intermediários da compilação do LaTeX (refeitos a cada geração).
+# O PDF entregável doc/build/tcc-latest.pdf e o README da pasta são versionados.
+doc/build/*
+!doc/build/README.md
+!doc/build/tcc-latest.pdf
