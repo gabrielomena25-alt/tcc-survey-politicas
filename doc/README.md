@@ -26,3 +26,12 @@ reaplicado aqui pelo agente `sincronizalatex` (ver
 
 Toda alteração nesta pasta passa pelo agente `metodologiadapesquisa`
 (ver `guardrails/metodologia.md`).
+
+## Situação na rodada 004 (14/12/2026)
+
+- [x] Modelo trocado para o repUERJ v.2026.03 (graduação) e código original
+      adicionado em `doc/`, num commit próprio (issue #1).
+- [x] Arquivo principal `doc/tcc.tex` com folha de rosto do TCC, declaração
+      de uso de IA e um arquivo por capítulo (só os títulos, por enquanto).
+- [ ] Migrar o conteúdo de `esboco/` para os capítulos do modelo.
+- [x] Tabelas de `doc/proveniencia/` incluídas como apêndice.

@@ -48,3 +48,22 @@ ser conferidos quando o código do modelo estiver em `doc/`.
 - Nota de revisão que **não** vai para o LaTeX: use `> Nota:` no início da linha.
 - Nada de dado pessoal identificável, de cliente ou do empregador
   (`guardrails/etica.md`).
+
+## Troca de modelo (rodada 004, 14/12/2026)
+
+O modelo de dissertação acima foi substituído pelo **repUERJ** (Instituto de
+Física da UERJ, v.2026.03), que atende a tese, dissertação e TCC, na versão
+de graduação. O registro acima fica preservado (guardrail de proveniência).
+
+| Campo | Valor |
+| --- | --- |
+| Modelo | repUERJ – Instituto de Física – UERJ, v.2026.03 |
+| Autor do modelo | Luis Fernando de Oliveira |
+| Licença | LaTeX Project Public License 1.3c |
+| Onde | Overleaf: https://www.overleaf.com/latex/templates/repuerj-dot-instituto-de-fisica-dot-uerj-v-dot-2026-dot-03/kpjgrmjfpfdw |
+| Chave na bibliografia | `repuerj` |
+| Arquivo principal | `doc/tcc.tex` (a partir do `modelo.tex` do repUERJ) |
+
+O repUERJ usa um arquivo principal único; as pastas `01_Pre_textuais/`,
+`02_CapN/` e `03_Conclusao/` do mapa acima continuam como destino, carregadas
+no `doc/tcc.tex` com `\input`.

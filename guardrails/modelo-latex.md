@@ -42,3 +42,34 @@ Nenhum texto do trabalho é escrito direto no LaTeX.
 - Citação só com chave existente em `doc/referencias.bib`. Chave inexistente
   bloqueia a reaplicação daquele trecho até a fonte ser registrada
   (`guardrails/referencias.md`).
+
+## Documento como código (issue #1 do orientador, 08/12/2026)
+
+Pedido do orientador na issue #1 ("guardrail latex"), acrescentado na
+rodada 004:
+
+- **Fluxo completo.** Markdown (`modelo-uerj/`, texto) → LaTeX (`doc/`,
+  diagramação) → PDF (entregável). O corpo de todo o trabalho sai do LaTeX,
+  e toda a diagramação é feita sobre o LaTeX.
+- **Modelo base.** Classe repUERJ (Instituto de Física da UERJ, v.2026.03),
+  configurada para graduação (`\grau{Bacharel}`). A versão original do
+  modelo entra em `doc/` num commit próprio, sem alterações, antes de
+  qualquer adaptação.
+- **LaTeX tratado como código.** Toda modificação passa por branch, commit,
+  push, análise, aceite e merge. Nada vai direto para a `main`.
+- **Entregável.** A geração produz o PDF em `doc/build/tcc-latest.pdf`,
+  versionado no repositório junto com as fontes (`doc/build/README.md`).
+- **Declaração de uso de IA.** O documento traz, como elemento pré-textual,
+  a declaração de que as referências iniciais, a Introdução e a revisão de
+  literatura especializada foram apoiadas por IA, com responsabilidade
+  direta do autor (texto em `modelo-uerj/01-pre-textuais.md`, LaTeX em
+  `doc/01_Pre_textuais/declaracao-ia.tex`).
+- **Só a primeira etapa.** O apoio de IA vale somente para a primeira etapa
+  do trabalho. Fora dela, nenhum agente escreve texto do trabalho.
+- **Scripts.** Toda manipulação suplementar do LaTeX é feita por scripts em
+  Python, na pasta `scripts/`. Bash só quando necessário e em último caso,
+  com o motivo registrado na tabela de proveniência da rodada. JavaScript
+  não é usado em hipótese nenhuma.
+- **Issues.** Ao modificar os artefatos, as issues e os bugs relacionados são
+  atualizados, ajustados ou encerrados conforme o progresso
+  (`guardrails/git.md`).

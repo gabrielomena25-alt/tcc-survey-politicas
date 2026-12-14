@@ -18,8 +18,8 @@ reaplica no LaTeX.
 | Coorientador | — |
 | Universidade | Universidade do Estado do Rio de Janeiro |
 | Campus | UERJ Zona Oeste (UERJ-ZO), Campo Grande |
-| Centro | a confirmar |
-| Instituto / unidade | a confirmar |
+| Centro | Centro de Tecnologia e Ciências (CTC) |
+| Instituto / unidade | Faculdade de Ciências Exatas e Engenharias (FCEE), Departamento de Computação |
 | Curso | Bacharelado em Ciência da Computação |
 | Disciplina | Projeto Final I (depois Projeto Final II) |
 | Tipo de trabalho | Projeto Final de graduação (TCC) |
@@ -28,12 +28,13 @@ reaplica no LaTeX.
 
 ## Texto da folha de rosto (natureza do trabalho)
 
-> Nota: redação sugerida; confirmar com o orientador o texto exato que a UERJ
-> usa para Projeto Final de graduação.
+> Nota: texto da versão de TCC de graduação do modelo repUERJ (definido pelo
+> autor em 14/12/2026). O modelo gera "ao Faculdade…"; aqui a preposição foi
+> corrigida para "à Faculdade…".
 
-Projeto Final apresentado ao curso de Bacharelado em Ciência da Computação da
-Universidade do Estado do Rio de Janeiro – Campus Zona Oeste, como requisito parcial para obtenção
-do grau de Bacharel em Ciência da Computação.
+Trabalho de Conclusão de Curso apresentado, como requisito parcial para
+obtenção do título de Graduado em Ciência da Computação, à Faculdade de
+Ciências Exatas e Engenharias, da Universidade do Estado do Rio de Janeiro.
 
 ## Folha de aprovação
 
@@ -54,3 +55,10 @@ do grau de Bacharel em Ciência da Computação.
 | --- | --- |
 | Palavras-chave (português) | ver `01-pre-textuais.md` |
 | CDU / número de chamada | a confirmar pela biblioteca |
+
+> Nota: centro e unidade preenchidos na rodada 004 (14/12/2026) a partir do
+> Projeto Pedagógico do curso de Ciência da Computação (FCEE/UERJ, 2023),
+> https://www.fcee.uerj.br/files/depcomp/cc/PPP_CC_2023_1.pdf. Conferir com o
+> orientador. Com `\grau{Bacharel}`, o repUERJ chama o documento de
+> "Trabalho de Conclusão de Curso"; o texto da folha de rosto acima entra no
+> `doc/tcc.tex` pelo comando `\preambulo`.

@@ -1,5 +1,16 @@
 # Diário do TCC
 
+## 14/12/2026 (rodada 004)
+- Orientador abriu três issues no GitHub: #1 guardrail LaTeX (08/12, com
+  comentário em 14/12 pedindo que issues e bugs sejam atualizados ou
+  encerrados conforme o progresso), #4 explicar no README os passos do LaTeX
+  com links para o modelo da UERJ, e #5 versionar os artefatos gerados,
+  inclusive o PDF mais recente.
+- Definido: cada issue é respondida por uma branch e pelo merge; commits com
+  `refs #N` e fechamento com `Closes #N`.
+- Issue #1: modelo trocado para o repUERJ (graduação); guardrails de modelo
+  LaTeX e de git complementados; declaração de uso de IA incluída.
+
 ## 11/12/2026 (rodada 003)
 - Orientador enviou o modelo LaTeX da UERJ (Overleaf: modelo de dissertação
   UERJ, PPG em Engenharia Mecânica) e definiu: criar um conjunto de `.md` no

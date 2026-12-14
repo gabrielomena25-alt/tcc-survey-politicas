@@ -17,6 +17,7 @@ acessada" = indicada, mas ainda não aberta.
 | proderjpe0122025 | PRODERJ – Pregão eletrônico para registro de preços PE-RP 012/2025 (Microsoft). https://www.rj.gov.br/proderj/node/1779 | – | – | não acessada | – |
 | lei14874 | BRASIL. Lei nº 14.874, de 28 de maio de 2024 (pesquisa com seres humanos). https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l14874.htm | 08/12/2026 | 08/12/2026 | trecho | 002 |
 | overleafuerj | SANTOS, F. M. Modelo de dissertação UERJ (PPG em Engenharia Mecânica). Overleaf, licença CC BY 4.0. https://pt.overleaf.com/latex/templates/modelo-de-dissertacao-uerj-ppg-em-engenharia-mecanica/gnmmhshkvkkj | 11/12/2026 | 11/12/2026 | página | 003 |
+| repuerj | OLIVEIRA, L. F. repUERJ – Instituto de Física – UERJ, v.2026.03: modelo de trabalho acadêmico em LaTeX. Overleaf, licença LPPL 1.3c. https://www.overleaf.com/latex/templates/repuerj-dot-instituto-de-fisica-dot-uerj-v-dot-2026-dot-03/kpjgrmjfpfdw | 14/12/2026 | 14/12/2026 | página | 004 |
 | fontelles2009 | FONTELLES, M. J.; SIMÕES, M. G.; FARIAS, S. H.; FONTELLES, R. G. S. Metodologia da pesquisa científica: diretrizes para a elaboração de um protocolo de pesquisa. (Veículo e ano a confirmar; recebido 13/03/2009, aprovado 28/08/2009.) https://files.cercomp.ufg.br/weby/up/150/o/Anexo_C8_NONAME.pdf | 08/12/2026 | 08/12/2026 | página | 002 |
 
 ## Microsoft – atualizações
