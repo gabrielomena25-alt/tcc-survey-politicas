@@ -1,0 +1,47 @@
+# Formatação do modelo UERJ
+
+**Status:** levantado da página do modelo no Overleaf em 11/12/2026; conferir
+contra o código quando ele estiver em `doc/`
+**Destino:** preâmbulo do arquivo principal e classe `uerj.cls`
+
+## Configuração do modelo
+
+| Item | Valor no modelo |
+| --- | --- |
+| Classe | `uerj` (arquivo `uerj.cls`, vem junto com o modelo) |
+| Opções da classe | `a4paper, 12pt, oneside, openany` |
+| Idioma | `babel` com `english, brazil`; `inputenc` em `utf8` |
+| Bibliografia | estilo `abnt-num`; arquivo `.bib` |
+| Numeração de equações | por capítulo |
+| Ambiente de definição | `deff`, numerado por seção |
+| Figuras | PNG e JPG funcionam (o original usava EPS) |
+| Links | `hyperref` com `hidelinks` |
+| Pastas do texto | `01_Pre_textuais/`, `02_Cap1/`, `03_Conclusao/` |
+| Índice remissivo e lista de abreviaturas | existem no modelo, comentados |
+
+## Adaptações para o TCC
+
+O modelo é de dissertação de mestrado. Para este TCC:
+
+| Item | No modelo | Neste trabalho |
+| --- | --- | --- |
+| Tipo de trabalho | Dissertação de mestrado | Projeto Final de graduação |
+| Programa | PPG em Engenharia Mecânica | Bacharelado em Ciência da Computação |
+| Grau | Mestre | Bacharel |
+| Texto da folha de rosto | do PPG | ver `00-metadados.md` |
+| Arquivo `.bib` | `dissertacao.bib` | `referencias.bib` |
+| Introdução | `01_Pre_textuais/introducao.tex` | mantida no mesmo lugar |
+| Capítulos | `02_Cap1/exemplo.tex` | uma pasta por capítulo: `02_Cap1/` a `02_Cap11/` |
+| Apêndices | não tem | tabelas de proveniência |
+
+> Nota: toda adaptação feita na classe ou no preâmbulo é registrada na tabela
+> de proveniência da rodada, com o motivo. A versão original do modelo fica
+> preservada no histórico do git (guardrail de proveniência).
+
+## Compilação
+
+- Editor: Overleaf (o mesmo projeto pode ser importado do GitHub) ou
+  instalação local (MiKTeX no Windows).
+- Sequência: `pdflatex` → `bibtex` → `pdflatex` → `pdflatex`.
+- Conferir na primeira compilação: acentos (utf8), estilo `abnt-num`
+  encontrado, datas de acesso aparecendo nas referências.
