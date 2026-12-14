@@ -1,0 +1,193 @@
+% ---------------------------------------------------------------
+% TCC -- Gestão de políticas de segurança em infraestrutura de TI híbrida
+% Gabriel Costa da Silva Omena -- Ciência da Computação -- UERJ Zona Oeste
+%
+% Arquivo principal, adaptado do modelo.tex do repUERJ v.2026.03
+% (Luis Fernando de Oliveira, Instituto de Física da UERJ, LPPL 1.3c).
+% O modelo original fica em modelo.tex, sem alterações.
+%
+% Regras: guardrails/modelo-latex.md. Os dados desta página vêm de
+% modelo-uerj/00-metadados.md e 01-pre-textuais.md; o texto dos capítulos
+% vem de modelo-uerj/02-textuais/ pelo agente sincronizalatex.
+% Gerar o PDF: python scripts/gerar_pdf.py (saída em doc/build/).
+% ---------------------------------------------------------------
+
+\documentclass[a4paper,12pt,oneside,onecolumn,final,fleqn]{repUERJ}
+
+\usepackage[brazil]{babel}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{indentfirst}
+\usepackage{graphicx}
+\usepackage{subfig}
+\usepackage{multirow}
+\usepackage{amsmath,amssymb}
+\usepackage[maxfloats=25]{morefloats}
+\usepackage[hyphens]{url}
+\usepackage[pagebackref]{hyperref}
+\usepackage[alf]{abntex2cite}  % citação autor-data (padrão do repUERJ)
+\usepackage[font=default,frame=no,backref=no,ilustrations=yes]{repUERJformat}
+\usepackage[dots=yes,num=yes]{repUERJpseudocode}
+\usepackage{xwatermark}
+
+% ---------------------------------------------------------------
+% Imagens pré-textuais
+% ---------------------------------------------------------------
+\logo{imagens/logo_uerj_cinza.png}
+\marcadagua{imagens/marcadagua_uerj_cinza.png}{1}{160}{255}
+
+% ---------------------------------------------------------------
+% Instituição (00-metadados.md; fonte: PPP do curso, FCEE/UERJ, 2023)
+% ---------------------------------------------------------------
+\instituicao{Universidade do Estado do Rio de Janeiro}
+            {Centro de Tecnologia e Ciências}
+            {Faculdade de Ciências Exatas e Engenharias}{}
+
+% ---------------------------------------------------------------
+% Autoria e título (00-metadados.md)
+% ---------------------------------------------------------------
+\autor{Gabriel Costa da Silva}{Omena}
+      {G. C. S.}
+
+\titulo{Gestão de políticas de segurança em infraestrutura de TI híbrida: um levantamento do estado da arte e um case aplicado}
+
+% Palavras-chave: a definir (01-pre-textuais.md)
+\palavraschaves{[a definir]}
+               {[a definir]}
+               {[a definir]}
+               {}
+
+\title{[Title in English, to be defined]}
+\keywords{[to be defined]}
+         {[to be defined]}
+         {[to be defined]}
+         {}
+
+\orientador{Prof. Esp.}
+           {Anderson Ferreira de}{Oliveira}
+           {Faculdade de Ciências Exatas e Engenharias -- UERJ}
+
+% Sem coorientador (00-metadados.md)
+
+% ---------------------------------------------------------------
+% Grau e curso: graduação (o repUERJ escreve "Trabalho de Conclusão de Curso")
+% ---------------------------------------------------------------
+\curso{Ciência da Computação}
+\grau{Bacharel}
+
+% Texto da folha de rosto (00-metadados.md): versão de TCC de graduação do
+% repUERJ, com "à Faculdade" no lugar do "ao" que o modelo gera
+\preambulo{Trabalho de Conclusão de Curso apresentado, como requisito parcial para obtenção do título de Graduado em Ciência da Computação, à Faculdade de Ciências Exatas e Engenharias, da Universidade do Estado do Rio de Janeiro.}
+
+% Local e data (ano da defesa a confirmar)
+\local{Rio de Janeiro}
+\data{[dia]}{[mês]}{[ano]}
+
+\hypersetup{
+  unicode=false,
+  pdftitle={\UERJtitulo{}},
+  pdfauthor={\UERJautor{}},
+  pdfsubject={\UERJpdfpreambulo{}},
+  pdfproducer={\packagename{}},
+  bookmarksdepth=4,
+  colorlinks=true,
+  linkcolor=blue,
+  citecolor=red,
+  filecolor=green,
+  urlcolor=magenta,
+}
+
+\begin{document}
+
+% ===============================================================
+% Elementos pré-textuais
+% ===============================================================
+\frontmatter
+
+\capa
+\folhaderosto
+
+% A ficha catalográfica é emitida pela biblioteca; confirmar se o TCC
+% precisa dela (00-metadados.md). Sem arquivo, o modelo mostra o espaço.
+\fichacatalografica{}
+
+% O orientador entra sozinho, pelo \orientador do preâmbulo.
+\begin{folhadeaprovacao}
+  \assinatura{Membro da banca a confirmar}
+             {Instituição a confirmar}
+  \assinatura{Membro da banca a confirmar}
+             {Instituição a confirmar}
+\end{folhadeaprovacao}
+
+% Dedicatória, agradecimentos e epígrafe: a decidir (01-pre-textuais.md)
+
+\input{01_Pre_textuais/declaracao-ia}
+
+\pretextualchapter{Resumo}
+\referencia
+
+[Resumo: escrito por último, quando os capítulos estiverem fechados.]
+~\\
+
+\imprimirchaves
+
+\pretextualchapter{Abstract}
+\reference
+
+[Abstract: written after the Portuguese abstract is approved.]
+~\\
+
+\printkeys
+
+\listadeilustracoes
+\listadetabelas
+\sumario
+
+% ===============================================================
+% Elementos textuais (texto vindo de modelo-uerj/02-textuais/)
+% ===============================================================
+\mainmatter
+
+\input{01_Pre_textuais/introducao}
+\input{02_Cap1/capitulo1}
+\input{02_Cap2/capitulo2}
+\input{02_Cap3/capitulo3}
+\input{02_Cap4/capitulo4}
+\input{02_Cap5/capitulo5}
+\input{02_Cap6/capitulo6}
+\input{02_Cap7/capitulo7}
+\input{02_Cap8/capitulo8}
+\input{02_Cap9/capitulo9}
+\input{02_Cap10/capitulo10}
+\input{02_Cap11/capitulo11}
+\input{03_Conclusao/conclusao}
+
+% ===============================================================
+% Elementos pós-textuais
+% ===============================================================
+\backmatter
+
+% Só aparecem as referências citadas no texto (\cite, \citeonline). Não usar
+% \nocite{*}: ele puxa as entradas de controle do abnTeX2 e quebra o BibTeX.
+\citeoption{abnt-options4}
+\bibliography{abnt-options,referencias}
+
+\appendix
+
+\chapter{Tabelas de proveniência}
+
+% As tabelas de proveniência usam \begin{table}[htbp] do LaTeX padrão; o
+% repUERJ pede \begin{table}[pos]{largura}. Neste trecho a sintaxe padrão é
+% restaurada, sem mexer nos arquivos das rodadas (proveniência por acréscimo).
+\begingroup
+\makeatletter
+\renewenvironment{table}[1][htbp]{\@float{table}[#1]}{\end@float}
+\makeatother
+\input{proveniencia/rodada-001}
+\input{proveniencia/rodada-002}
+\input{proveniencia/rodada-003}
+\input{proveniencia/rodada-004}
+\clearpage
+\endgroup
+
+\end{document}
