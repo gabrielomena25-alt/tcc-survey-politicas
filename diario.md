@@ -12,6 +12,7 @@
   LaTeX e de git complementados; declaração de uso de IA incluída.
 - Issue #5: script `scripts/gerar_pdf.py` e pasta `doc/build/` com o PDF
   entregável `tcc-latest.pdf`.
+- Issue #4: README com o passo a passo do LaTeX e os links do modelo.
 
 ## 11/12/2026 (rodada 003)
 - Orientador enviou o modelo LaTeX da UERJ (Overleaf: modelo de dissertação

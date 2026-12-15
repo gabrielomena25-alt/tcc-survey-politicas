@@ -42,3 +42,47 @@ fica registrada numa branch própria e numa tabela suplementar em
 | `agentes/` | Agentes de metodologia (`metodologiadapesquisa`) e de sincronização Markdown → LaTeX (`sincronizalatex`) |
 | `modelo-uerj/` | Texto do trabalho em Markdown, no formato do modelo UERJ (fonte do LaTeX) |
 | `doc/` | Documento final em LaTeX, referências (`.bib`) e tabelas de proveniência |
+
+## Documento em LaTeX: como gerar o PDF
+
+O texto é escrito em Markdown (`modelo-uerj/`), diagramado em LaTeX (`doc/`)
+e entregue em PDF (`doc/build/tcc-latest.pdf`). As regras estão em
+`guardrails/modelo-latex.md`.
+
+### Modelo da UERJ usado
+
+- **repUERJ – Instituto de Física – UERJ, v.2026.03** (Luis Fernando de
+  Oliveira, licença LPPL 1.3c), na versão de graduação:
+  [página do modelo no Overleaf](https://www.overleaf.com/latex/templates/repuerj-dot-instituto-de-fisica-dot-uerj-v-dot-2026-dot-03/kpjgrmjfpfdw).
+- Outros modelos LaTeX da UERJ:
+  [galeria UERJ no Overleaf](https://www.overleaf.com/gallery/tagged/uerj).
+- O código original do modelo está em `doc/`, no commit em que foi
+  adicionado, sem alterações. As adaptações para o TCC vêm em commits
+  seguintes e estão descritas em `modelo-uerj/04-formatacao.md`.
+
+### Passo a passo
+
+1. **Instalar o LaTeX** (uma vez). No Windows, o
+   [MiKTeX](https://miktex.org/download); no Linux, o TeX Live. Na primeira
+   compilação o MiKTeX pede para baixar pacotes que faltam: aceite.
+2. **Instalar o Python 3** (uma vez), para o script de geração.
+3. **Abrir uma branch** a partir da `main` (`guardrails/git.md`).
+4. **Editar o texto** em `modelo-uerj/` e levar para o LaTeX com o agente
+   `sincronizalatex`, com permissão do autor.
+5. **Gerar o PDF**, na raiz do repositório:
+
+       python scripts/gerar_pdf.py
+
+   O script roda `pdflatex` → `bibtex` → `pdflatex` → `pdflatex` sobre
+   `doc/tcc.tex` e grava os artefatos em `doc/build/` (o equivalente ao
+   `target`). O PDF entregável fica em `doc/build/tcc-latest.pdf`.
+6. **Conferir o PDF**: acentos, referências com data de acesso, sumário e a
+   declaração de uso de IA antes do resumo.
+7. **Commit, pull request e merge**: as fontes e o `tcc-latest.pdf` entram
+   juntos, com `refs #N` ou `Closes #N` da issue que a mudança responde.
+
+### Pelo Overleaf (alternativa)
+
+O mesmo projeto pode ser aberto no Overleaf importando os arquivos de `doc/`.
+O que for mudado lá volta para o repositório pelo mesmo fluxo de branch e
+merge; o Overleaf não substitui o git.
