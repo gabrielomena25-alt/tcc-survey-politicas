@@ -10,6 +10,8 @@
   `refs #N` e fechamento com `Closes #N`.
 - Issue #1: modelo trocado para o repUERJ (graduação); guardrails de modelo
   LaTeX e de git complementados; declaração de uso de IA incluída.
+- Issue #5: script `scripts/gerar_pdf.py` e pasta `doc/build/` com o PDF
+  entregável `tcc-latest.pdf`.
 
 ## 11/12/2026 (rodada 003)
 - Orientador enviou o modelo LaTeX da UERJ (Overleaf: modelo de dissertação

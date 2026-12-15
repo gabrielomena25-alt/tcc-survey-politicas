@@ -1,0 +1,7 @@
+# Texto com fim de linha LF no repositório (evita diffs de linha inteira
+# entre Windows e Linux, como no conflito do diario.md na rodada 002).
+* text=auto eol=lf
+# Artefatos binários: sem conversão e sem diff de texto.
+*.pdf binary
+*.png binary
+*.jpg binary
