@@ -14,8 +14,8 @@ reaplica no LaTeX.
 | Título | Gestão de políticas de segurança em infraestrutura de TI híbrida |
 | Subtítulo | um levantamento do estado da arte e um case aplicado |
 | Autor | Gabriel Costa da Silva Omena |
-| Orientador | Prof. Esp. Anderson Ferreira de Oliveira |
-| Coorientador | — |
+| Orientadora | Profa. Dra. Adriana Aparicio Sicsú Ayres do Nascimento (Professora Associada da UERJ) |
+| Coorientador | Prof. Esp. Anderson Ferreira de Oliveira (instituição a confirmar) |
 | Universidade | Universidade do Estado do Rio de Janeiro |
 | Campus | UERJ Zona Oeste (UERJ-ZO), Campo Grande |
 | Centro | Centro de Tecnologia e Ciências (CTC) |
@@ -41,7 +41,8 @@ Ciências Exatas e Engenharias, da Universidade do Estado do Rio de Janeiro.
 | Campo | Valor |
 | --- | --- |
 | Data da aprovação | a confirmar |
-| Banca — orientador | Prof. Esp. Anderson Ferreira de Oliveira |
+| Banca — orientadora | Profa. Dra. Adriana Aparicio Sicsú Ayres do Nascimento |
+| Banca — coorientador | Prof. Esp. Anderson Ferreira de Oliveira |
 | Banca — membro 2 | a confirmar |
 | Banca — membro 3 | a confirmar |
 
@@ -62,3 +63,7 @@ Ciências Exatas e Engenharias, da Universidade do Estado do Rio de Janeiro.
 > orientador. Com `\grau{Bacharel}`, o repUERJ chama o documento de
 > "Trabalho de Conclusão de Curso"; o texto da folha de rosto acima entra no
 > `doc/tcc.tex` pelo comando `\preambulo`.
+
+> Nota: orientadora e coorientador corrigidos na rodada 005 (15/12/2026),
+> issue #16. Nome completo da orientadora conferido pelo autor no resumo do
+> currículo Lattes (via Escavador, dados coletados em 07/04/2026).

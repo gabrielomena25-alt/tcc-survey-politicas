@@ -1,5 +1,20 @@
 # Diário do TCC
 
+## 15/12/2026 (rodada 005)
+- Coorientador abriu 13 issues (#9 a #21): experimento no Azure com scripts
+  PowerShell (#9 a #15) e ajustes no documento (#16 a #21). Agrupadas em
+  rodadas: 005 (#16, #18, #20), 006 (#17, #21), 007 (#19) e 008 em diante
+  (#9 a #15).
+- Issue #16: a orientadora é a Profa. Dra. Adriana Aparicio Sicsú Ayres do
+  Nascimento; o Prof. Esp. Anderson Ferreira de Oliveira é coorientador.
+- Issue #18: palavras-chave definidas (Gestão de políticas; Segurança da
+  informação; Infraestrutura de TI híbrida).
+- Issue #20: primeira versão do Resumo. O Abstract é a tradução literal do
+  Resumo no Google Tradutor, com aviso no documento.
+- Decisões para o experimento (#9 a #15): nuvem Azure (nível gratuito),
+  conta pessoal do autor, scripts rodando no Windows do autor, dados de
+  funcionários fictícios e script 24x7 com modo simulação (dia acelerado).
+
 ## 14/12/2026 (rodada 004)
 - Orientador abriu três issues no GitHub: #1 guardrail LaTeX (08/12, com
   comentário em 14/12 pedindo que issues e bugs sejam atualizados ou
