@@ -24,7 +24,7 @@ reaplica no LaTeX.
 | Disciplina | Projeto Final I (depois Projeto Final II) |
 | Tipo de trabalho | Projeto Final de graduação (TCC) |
 | Cidade | Rio de Janeiro |
-| Ano | a confirmar (ano da defesa) |
+| Ano | 2027 (issue #22) |
 
 ## Texto da folha de rosto (natureza do trabalho)
 
@@ -33,8 +33,11 @@ reaplica no LaTeX.
 > corrigida para "à Faculdade…".
 
 Trabalho de Conclusão de Curso apresentado, como requisito parcial para
-obtenção do título de Graduado em Ciência da Computação, à Faculdade de
+obtenção do título de Bacharel em Ciência da Computação, à Faculdade de
 Ciências Exatas e Engenharias, da Universidade do Estado do Rio de Janeiro.
+
+> Nota (rodada 006, issue #24): o curso é bacharelado, então o título é
+> "Bacharel em Ciência da Computação", e não "Graduado" como gerava o modelo.
 
 ## Folha de aprovação
 
@@ -67,3 +70,7 @@ Ciências Exatas e Engenharias, da Universidade do Estado do Rio de Janeiro.
 > Nota: orientadora e coorientador corrigidos na rodada 005 (15/12/2026),
 > issue #16. Nome completo da orientadora conferido pelo autor no resumo do
 > currículo Lattes (via Escavador, dados coletados em 07/04/2026).
+
+> Nota (rodada 006, 16/12/2026): no documento, o nome da orientadora aparece
+> como "Adriana A. Sicsú Ayres do Nascimento" (Aparicio abreviado) para caber
+> numa linha da folha de rosto. Decisão do autor.

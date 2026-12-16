@@ -64,11 +64,12 @@ tradução automática do Resumo (Google Tradutor), sem revisão manual.
 
 > Nota: preencher o nome da ferramenta e a data antes da entrega.
 
-Declaro que este trabalho contou com o apoio de ferramenta de inteligência
-artificial generativa (Claude, da Anthropic) exclusivamente na
-primeira etapa do Projeto Final, nas seguintes partes: levantamento das
-referências iniciais, redação da Introdução e redação da revisão de
-literatura especializada.
+Declaro que este trabalho contou com o auxílio de ferramenta de inteligência
+artificial generativa (Claude, da Anthropic) na primeira etapa do Projeto
+Final, nas seguintes partes: auxílio ao levantamento das referências
+iniciais, auxílio para melhoria da redação da Introdução, apoio
+suplementar na redação da revisão de literatura especializada e auxílio na
+redação da primeira versão do Resumo.
 
 O uso seguiu regras escritas e versionadas no repositório do trabalho
 (guardrails de proveniência, git, referências, metodologia, ética e modelo
@@ -76,6 +77,11 @@ LaTeX). Cada contribuição da ferramenta foi feita em branch própria, revisada
 por mim e aceita por meio de commit e merge, e está registrada nas tabelas de
 proveniência de cada rodada.
 
-As demais etapas do trabalho não contaram com esse apoio. Revisei, conferi as
-fontes e adaptei todo o conteúdo, e assumo responsabilidade direta e integral
+Revisei, conferi as fontes e adaptei todo o conteúdo, e assumo responsabilidade direta e integral
 pelo texto, pelas referências e pelas conclusões apresentadas.
+
+> Nota (rodada 006, 16/12/2026): declaração ajustada pelas issues #25 (o
+> auxílio é da máquina, a responsabilidade é do autor) e #26 (cortada a frase
+> sobre as demais etapas, cedo demais para afirmar). Pelo mesmo motivo saiu
+> o "exclusivamente". O Resumo entrou na lista porque sua primeira versão
+> (rodada 005) foi redigida com auxílio de IA e revisada pelo autor.

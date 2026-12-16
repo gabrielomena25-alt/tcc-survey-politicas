@@ -15,6 +15,14 @@
 \documentclass[a4paper,12pt,oneside,onecolumn,final,fleqn]{repUERJ}
 
 \usepackage[brazil]{babel}
+
+% Regra de hifenização (issue #23, 04-formatacao.md): palavras inteiras.
+% Penalidade máxima para quebrar palavra e folga extra de espaçamento para
+% o LaTeX acomodar a linha sem hifenizar.
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+\tolerance=2000
+\emergencystretch=3em
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
 \usepackage{indentfirst}
@@ -65,9 +73,10 @@
          {Hybrid IT infrastructure}
          {}
 
-% Orientadora e coorientador (00-metadados.md, issue #16)
+% Orientadora e coorientador (00-metadados.md, issue #16). "Aparicio"
+% abreviado para caber numa linha na folha de rosto (decisão do autor)
 \orientador[Orientadora]{Profa. Dra.}
-           {Adriana Aparicio Sicsú Ayres do}{Nascimento}
+           {Adriana A. Sicsú Ayres do}{Nascimento}
            {Universidade do Estado do Rio de Janeiro}
 
 \coorientador{Prof. Esp.}
@@ -82,11 +91,11 @@
 
 % Texto da folha de rosto (00-metadados.md): versão de TCC de graduação do
 % repUERJ, com "à Faculdade" no lugar do "ao" que o modelo gera
-\preambulo{Trabalho de Conclusão de Curso apresentado, como requisito parcial para obtenção do título de Graduado em Ciência da Computação, à Faculdade de Ciências Exatas e Engenharias, da Universidade do Estado do Rio de Janeiro.}
+\preambulo{Trabalho de Conclusão de Curso apresentado, como requisito parcial para obtenção do título de Bacharel em Ciência da Computação, à Faculdade de Ciências Exatas e Engenharias, da Universidade do Estado do Rio de Janeiro.}
 
-% Local e data (ano da defesa a confirmar)
+% Local e data (ano 2027, issue #22; dia e mês da defesa a confirmar)
 \local{Rio de Janeiro}
-\data{[dia]}{[mês]}{[ano]}
+\data{[dia]}{[mês]}{2027}
 
 \hypersetup{
   unicode=false,
@@ -194,11 +203,20 @@ This work presents a state-of-the-art survey on security policy management withi
 \makeatletter
 \renewenvironment{table}[1][htbp]{\@float{table}[#1]}{\end@float}
 \makeatother
+% Tabelas de proveniência: letra menor, células alinhadas à esquerda
+% (evita colunas estouradas sem mexer nos arquivos das rodadas)
+\let\small\scriptsize
+\setlength{\tabcolsep}{3pt}
+\makeatletter
+\g@addto@macro\@arrayparboxrestore{\raggedright\let\\\tabularnewline
+  \hyphenpenalty=10000\exhyphenpenalty=10000}
+\makeatother
 \input{proveniencia/rodada-001}
 \input{proveniencia/rodada-002}
 \input{proveniencia/rodada-003}
 \input{proveniencia/rodada-004}
 \input{proveniencia/rodada-005}
+\input{proveniencia/rodada-006}
 \clearpage
 \endgroup
 
