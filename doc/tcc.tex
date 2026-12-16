@@ -51,23 +51,28 @@
 
 \titulo{Gestão de políticas de segurança em infraestrutura de TI híbrida: um levantamento do estado da arte e um case aplicado}
 
-% Palavras-chave: a definir (01-pre-textuais.md)
-\palavraschaves{[a definir]}
-               {[a definir]}
-               {[a definir]}
+% Palavras-chave (01-pre-textuais.md, issue #18)
+\palavraschaves{Gestão de políticas}
+               {Segurança da informação}
+               {Infraestrutura de TI híbrida}
                {}
 
-\title{[Title in English, to be defined]}
-\keywords{[to be defined]}
-         {[to be defined]}
-         {[to be defined]}
+% Título e keywords em inglês: tradução do Google Tradutor (issue #20),
+% colada pelo autor em 01-pre-textuais.md
+\title{Security policy management in hybrid IT infrastructure: a state-of-the-art survey and an applied case study}
+\keywords{Policy management}
+         {Information security}
+         {Hybrid IT infrastructure}
          {}
 
-\orientador{Prof. Esp.}
-           {Anderson Ferreira de}{Oliveira}
-           {Faculdade de Ciências Exatas e Engenharias -- UERJ}
+% Orientadora e coorientador (00-metadados.md, issue #16)
+\orientador[Orientadora]{Profa. Dra.}
+           {Adriana Aparicio Sicsú Ayres do}{Nascimento}
+           {Universidade do Estado do Rio de Janeiro}
 
-% Sem coorientador (00-metadados.md)
+\coorientador{Prof. Esp.}
+             {Anderson Ferreira de}{Oliveira}
+             {[instituição a confirmar]}
 
 % ---------------------------------------------------------------
 % Grau e curso: graduação (o repUERJ escreve "Trabalho de Conclusão de Curso")
@@ -111,7 +116,7 @@
 % precisa dela (00-metadados.md). Sem arquivo, o modelo mostra o espaço.
 \fichacatalografica{}
 
-% O orientador entra sozinho, pelo \orientador do preâmbulo.
+% Orientadora e coorientador entram sozinhos, pelo preâmbulo.
 \begin{folhadeaprovacao}
   \assinatura{Membro da banca a confirmar}
              {Instituição a confirmar}
@@ -126,7 +131,8 @@
 \pretextualchapter{Resumo}
 \referencia
 
-[Resumo: escrito por último, quando os capítulos estiverem fechados.]
+% Resumo (01-pre-textuais.md, issue #20): primeira versão, revisar ao fim
+Este trabalho apresenta um levantamento do estado da arte (\textit{technology survey}) sobre a gestão de políticas de segurança em infraestrutura de tecnologia da informação híbrida, em que servidores locais, serviços em nuvem e diferentes sistemas operacionais convivem no mesmo ambiente. O objetivo é descrever como as organizações definem, aplicam e verificam políticas de segurança nesse cenário e identificar as lacunas que ainda existem. A pesquisa é descritiva, com revisão de literatura especializada, e compara soluções de identidade (Active Directory e Microsoft Entra ID), de gestão de dispositivos e políticas (GPO e Microsoft Intune), de atualização (WSUS), de monitoramento e resposta (Wazuh, Trend Vision One e SIEM) e de rede (\textit{firewall}). Como case aplicado, propõe-se um conjunto de \textit{scripts} em PowerShell, executados em máquina virtual no nível gratuito do Microsoft Azure, que provisionam o servidor, configuram a conectividade, aplicam uma política de configuração do Windows Server e automatizam o ciclo de vida das contas de usuário de uma empresa fictícia com cerca de 500 funcionários: cadastro, desligamento e afastamentos temporários. Os \textit{scripts} fazem parte do corpo do documento. A primeira etapa do trabalho contou com apoio de inteligência artificial generativa, sob regras escritas e versionadas (\textit{guardrails}) que registram a proveniência de cada contribuição.
 ~\\
 
 \imprimirchaves
@@ -134,10 +140,15 @@
 \pretextualchapter{Abstract}
 \reference
 
-[Abstract: written after the Portuguese abstract is approved.]
+% Abstract: tradução literal do Resumo pelo Google Tradutor (issue #20),
+% colada pelo autor em 01-pre-textuais.md e reaplicada aqui
+This work presents a state-of-the-art survey on security policy management within hybrid information technology infrastructures, where on-premises servers, cloud services, and various operating systems coexist. The objective is to describe how organizations define, implement, and verify security policies in such environments, while identifying existing gaps. The research is descriptive and includes a review of specialized literature, comparing solutions for identity (Active Directory and Microsoft Entra ID), device and policy management (GPO and Microsoft Intune), updates (WSUS), monitoring and response (Wazuh, Trend Vision One, and SIEM), and network security (firewalls). As a practical case study, a set of PowerShell scripts---executed on a virtual machine within the Microsoft Azure free tier---is proposed. These scripts provision the server, configure connectivity, apply a Windows Server configuration policy, and automate the user account lifecycle for a hypothetical company with approximately 500 employees, covering onboarding, offboarding, and temporary leaves. The scripts are included within the body of the document. The initial phase of this work was supported by generative artificial intelligence, governed by documented and version-controlled rules (``guardrails'') that track the provenance of each contribution.
 ~\\
 
 \printkeys
+
+\vspace{\baselineskip}
+\noindent\textit{Aviso: Abstract gerado por tradução automática do Resumo (Google Tradutor), sem revisão manual.}
 
 \listadeilustracoes
 \listadetabelas
@@ -187,6 +198,7 @@
 \input{proveniencia/rodada-002}
 \input{proveniencia/rodada-003}
 \input{proveniencia/rodada-004}
+\input{proveniencia/rodada-005}
 \clearpage
 \endgroup
 
