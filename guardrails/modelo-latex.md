@@ -73,3 +73,10 @@ rodada 004:
 - **Issues.** Ao modificar os artefatos, as issues e os bugs relacionados são
   atualizados, ajustados ou encerrados conforme o progresso
   (`guardrails/git.md`).
+
+## Hifenização
+
+- O documento não hifeniza palavras (issue #23). A regra fica no preâmbulo
+  de `doc/tcc.tex` e está descrita em `modelo-uerj/04-formatacao.md`.
+- Nenhum agente pode afrouxar essa regra. Se uma linha estourar, a solução é
+  reescrever o trecho no Markdown.

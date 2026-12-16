@@ -1,5 +1,25 @@
 # Diário do TCC
 
+## 16/12/2026 (rodada 006)
+- Coorientador abriu as issues #22 a #27 sobre o PDF da rodada 004.
+- #22: ano do trabalho na capa passa a ser 2027.
+- #23: regra para evitar ao máximo a hifenização, no preâmbulo e descrita em
+  `04-formatacao.md` e no guardrail de modelo LaTeX.
+- #24: o curso é bacharelado; folha de rosto passa a dizer "título de
+  Bacharel em Ciência da Computação".
+- #25 e #26: declaração de uso de IA reescrita (o auxílio é da máquina, a
+  responsabilidade é do autor; cortada a frase sobre as demais etapas).
+- Declaração passa a citar também o auxílio na primeira versão do Resumo.
+- Nova regra de autoria no guardrail de proveniência: a partir da rodada
+  007, o autor escreve o primeiro rascunho e a IA auxilia na melhoria.
+- #27: o Abstract já entrou na rodada 005.
+- Nome da orientadora com "Aparicio" abreviado (A.) para caber numa linha
+  na folha de rosto.
+- Tabelas de proveniência com letra menor e células alinhadas à esquerda,
+  porque sem hifenização o texto justificado abria buracos.
+- Preenchidos o aceite (16/12/2026) e as revisões (Pendente) da tabela da
+  rodada 005, que tinham ficado em branco no commit.
+
 ## 15/12/2026 (rodada 005)
 - Coorientador abriu 13 issues (#9 a #21): experimento no Azure com scripts
   PowerShell (#9 a #15) e ajustes no documento (#16 a #21). Agrupadas em

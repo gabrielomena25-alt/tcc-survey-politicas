@@ -64,3 +64,21 @@ O modelo é de dissertação de mestrado. Para este TCC:
 - Na folha de aprovação, o orientador entra sozinho; as outras assinaturas
   não podem começar com `[`, porque o LaTeX lê como medida de espaço.
 
+## Hifenização (issue #23)
+
+Regra: **nenhuma palavra é quebrada no fim da linha**, salvo em caso
+praticamente impossível de evitar. No preâmbulo de `doc/tcc.tex`:
+
+- `\hyphenpenalty=10000` e `\exhyphenpenalty=10000`: penalidade máxima para
+  hifenizar, inclusive em palavras que já têm hífen;
+- `\tolerance=2000` e `\emergencystretch=3em`: o LaTeX pode esticar um pouco
+  mais os espaços entre palavras para fechar a linha sem quebrar palavra.
+
+Ao gerar o PDF, conferir no log se apareceram avisos de linha estourada
+(*overfull hbox*); se aparecer, ajustar a frase no Markdown, nunca liberar a
+hifenização.
+
+Nas tabelas de proveniência, as colunas são estreitas; sem hifenização, o
+texto justificado abria buracos entre as palavras. Por isso, só nessas
+tabelas, a letra é menor e as células ficam alinhadas à esquerda (ajuste
+feito em `doc/tcc.tex`, sem mexer nos arquivos das rodadas).

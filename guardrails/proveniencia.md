@@ -35,3 +35,18 @@ Cada evolução da pesquisa gera um arquivo
 | Aceite | Data em que o autor aceitou a mudança |
 
 As tabelas são incluídas como material suplementar do documento final.
+
+## Autoria do texto (issue #25)
+
+"A responsabilidade é do autor. O auxílio é da máquina." A partir da rodada
+007 (16/12/2026):
+
+1. O autor escreve o primeiro rascunho de todo texto do trabalho (pode ser
+   cru, a partir das anotações à mão, leituras e conversas com a orientação).
+2. A IA auxilia: melhora a redação, organiza, sugere fontes e confere
+   referências. Não escreve texto do trabalho do zero.
+3. A tabela da rodada registra, na coluna Origem, "Rascunho do autor;
+   melhoria com auxílio de IA (Claude)".
+
+Textos anteriores redigidos com auxílio de IA (Resumo da rodada 005) estão
+declarados na Declaração de uso de IA e registrados nas tabelas das rodadas.
